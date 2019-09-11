@@ -1,4 +1,6 @@
-## SQLite
+## Configure
+
+### SQLite
 ``` clojure
  :db {
         :classname   "org.sqlite.JDBC"
@@ -7,7 +9,7 @@
         }
 ```
 
-## MySQL
+### MySQL
 ``` clojure
  :db {
        :dbtype "mysql"
@@ -17,7 +19,7 @@
        }
 ```
 
-## PostgreSQL
+### PostgreSQL
 ``` clojure
  :db {
        :dbtype "postgresql"
@@ -30,11 +32,19 @@
        }
 ```
 
-## URI: Support PostgreSQL (Heroku, RedHat OpenShift and others) and MySQL
+### URI: Support PostgreSQL (Heroku, RedHat OpenShift and others) and MySQL
 
 ``` clojure
 
  :db {
       :connection-uri (to-jdbc-uri "postgresql://postgres:postgres@localhost:5432/example?ssl=false&sslfactory=org.postgresql.ssl.NonValidatingFactory")
      }
+```
+## Migrate
+
+``` bash
+lein migrate
+```
+``` bash
+lein rollback
 ```
