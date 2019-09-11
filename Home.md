@@ -1,5 +1,7 @@
 Welcome to the Tadam Framework wiki!
 
+Tadam is a simple server-side rendering framework to create simple and secure pages, so simple that it looks like magic.
+
 ## It comes in the box
 
 - Rendering of HTML templates.
