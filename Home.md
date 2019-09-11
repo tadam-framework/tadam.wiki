@@ -13,6 +13,7 @@ Tadam is a simple server-side rendering framework to create complete and secure 
 - Admin panel.
 - Sending emails.
 - Ready for Heroku.
+- Terminal manager for repetitive tasks.
 
 ## Rendering
 
