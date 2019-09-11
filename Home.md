@@ -11,6 +11,7 @@ Tadam is a simple server-side rendering framework to create complete and secure 
 - Login/Signup system.
 - Private pages protected with sessions.
 - Admin panel.
+- Form Validations.
 - Sending emails.
 - Ready for Heroku.
 - Terminal manager for repetitive tasks.
