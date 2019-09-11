@@ -1,6 +1,3 @@
-
-
-
 ``` clojure
 (ns my-namespace
   (:require 
@@ -74,6 +71,11 @@
 ```
 
 ## Page 404
+
+(ns my-namespace
+  (:require 
+   [tadam.templates :refer [render-404]]
+   ))
 
 ``` clojure
 (defn page-404
