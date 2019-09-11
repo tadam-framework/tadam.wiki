@@ -1,6 +1,8 @@
 ## Configure
 
 ### SQLite
+                 [org.xerial/sqlite-jdbc "3.7.2"]
+
 ``` clojure
  :db {
         :classname   "org.sqlite.JDBC"
@@ -20,6 +22,9 @@
 ```
 
 ### PostgreSQL
+
+                [org.postgresql/postgresql "42.2.6"]
+
 ``` clojure
  :db {
        :dbtype "postgresql"
@@ -34,8 +39,10 @@
 
 ### URI: Support PostgreSQL (Heroku, RedHat OpenShift and others) and MySQL
 
-``` clojure
+                 [com.carouselapps/to-jdbc-uri "0.5.0"]
 
+
+``` clojure
  :db {
       :connection-uri (to-jdbc-uri "postgresql://postgres:postgres@localhost:5432/example?ssl=false&sslfactory=org.postgresql.ssl.NonValidatingFactory")
      }
