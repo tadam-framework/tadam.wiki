@@ -64,7 +64,12 @@ lein rollback
 (query_one ["SELECT * FROM users WHERE id = ?" 1])
 ```
 ``` clojure
-[tadam.db :refer [query_all query_one]]
+[tadam.db :refer [query_all]]
 
 (query_all ["SELECT * FROM posts"])
+```
+## Insert
+
+``` clojure
+(insert :users [{:first_name "Doctor" :email "who@tardis.time" :password "I hate Daleks" :role_id 1 :is_active true}])
 ```
