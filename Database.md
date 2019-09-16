@@ -55,3 +55,16 @@ lein migrate
 ``` bash
 lein rollback
 ```
+
+## Query
+
+``` clojure
+[tadam.db :refer [query_one]]
+
+(query_one ["SELECT * FROM users WHERE id = ?" 1])
+```
+``` clojure
+[tadam.db :refer [query_all query_one]]
+
+(query_all ["SELECT * FROM posts"])
+```
