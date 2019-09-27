@@ -1,25 +1,25 @@
-## Example
+## Configure
+
+.lein-env
 
 ``` clojure
-:profiles {
-             :dev  {
-                    :env {
-                          ;; DEBUG
-                          :debug true
-                          :port  4000
-                          ;; DATABASE
-                          :db    {
-                                  :classname   "org.sqlite.JDBC"
-                                  :subprotocol "sqlite"
-                                  :subname     "db.sqlite"
-                                  }
-                          }
-                    }
-             :prod {
-                    :env {
-                          :debug false
-                          :port  80
-                          }
-                    }
-             }
+{
+  :domain "http://localhost:4000"
+  :debug  true
+  :port   4000
+  :db     {
+            :classname   "org.sqlite.JDBC"
+            :subprotocol "sqlite"
+            :subname     "db.sqlite"
+            }
+  :email  {
+            :host "localhost"
+            :user ""
+            :pass ""
+            :ssl  false
+            :port 1025
+            :from "Tadam Framework <no-reply@tadam-framework.dev>"
+            }
+}
+                          
 ```
