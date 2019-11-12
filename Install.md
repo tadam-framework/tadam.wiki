@@ -15,3 +15,5 @@ lein migrate
 ```
 lein run
 ```
+
+Now open http://localhost:4000
